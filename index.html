@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Casino Slot Machine</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎰 CASINO SLOT MACHINE</h1>
+        
+        <div class="game-info">
+            <div class="balance-section">
+                <p>Saldo Anda:</p>
+                <h2 id="balance">$1000</h2>
+            </div>
+            
+            <div class="stats-section">
+                <p>Total Menang: <span id="totalWins">$0</span></p>
+                <p>Total Kalah: <span id="totalLoss">$0</span></p>
+            </div>
+        </div>
+
+        <div class="slot-machine">
+            <div class="slot-display">
+                <div class="reel" id="reel1">🍒</div>
+                <div class="reel" id="reel2">🍒</div>
+                <div class="reel" id="reel3">🍒</div>
+            </div>
+        </div>
+
+        <div class="bet-section">
+            <label for="betAmount">Taruhan ($):</label>
+            <input type="number" id="betAmount" min="10" max="500" value="50" step="10">
+            
+            <div class="bet-buttons">
+                <button class="btn-preset" data-bet="25">$25</button>
+                <button class="btn-preset" data-bet="50">$50</button>
+                <button class="btn-preset" data-bet="100">$100</button>
+                <button class="btn-preset" data-bet="250">$250</button>
+            </div>
+        </div>
+
+        <div class="action-buttons">
+            <button id="spinBtn" class="btn-spin">PUTAR</button>
+            <button id="resetBtn" class="btn-reset">Reset Game</button>
+        </div>
+
+        <div class="result-section">
+            <h3 id="resultMessage"></h3>
+            <p id="resultDetails"></p>
+        </div>
+
+        <div class="symbols-legend">
+            <h4>Simbol & Hadiah:</h4>
+            <ul>
+                <li>🍒 🍒 🍒 = $10 x Taruhan</li>
+                <li>🍋 🍋 🍋 = $15 x Taruhan</li>
+                <li>🍊 🍊 🍊 = $20 x Taruhan</li>
+                <li>⭐ ⭐ ⭐ = $50 x Taruhan</li>
+                <li>💎 💎 💎 = $100 x Taruhan (JACKPOT!)</li>
+            </ul>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
